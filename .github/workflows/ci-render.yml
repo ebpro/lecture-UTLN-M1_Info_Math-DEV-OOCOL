@@ -25,3 +25,4 @@ jobs:
       quarto-image: "ghcr.io/ebpro/solen:quarto-full-v1.3.42"
       profiles: "notes,slides"
       enable-docker: true
+      runner-labels: [self-hosted, linux, ebpro-org, x64]
